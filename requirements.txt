@@ -7,3 +7,4 @@ shap
 xgboost
 scikit-learn
 streamlit
+ipython
