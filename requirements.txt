@@ -5,3 +5,5 @@ joblib
 matplotlib
 shap
 xgboost
+scikit-learn
+streamlit
